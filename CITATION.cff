@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Forward Equations and Implied Trees: companion code"
+authors:
+  - family-names: "Cançado Assunção"
+    given-names: "Osvaldo Paulo Israel"
+    affiliation: "Bradesco Asset Management; FGV EESP"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-03"
+preferred-citation:
+  type: article
+  title: "Forward Equations and Implied Trees: A Unified No-Arbitrage View of Dupire and HJM"
+  authors:
+    - family-names: "Cançado Assunção"
+      given-names: "Osvaldo Paulo Israel"
+  year: 2026
+  notes: "Submitted manuscript."
