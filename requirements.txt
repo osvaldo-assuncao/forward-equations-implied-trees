@@ -1,0 +1,12 @@
+# Tested with Python 3.13 and the versions below.
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+polars==2.1.0
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+# Optional: only needed to fetch DI1 data live from B3 (USE_PYIELD = True
+# in notebooks/hoolee_empirical_di.ipynb). The archived snapshot in data/
+# is used by default.
+# pyield==0.63.0
